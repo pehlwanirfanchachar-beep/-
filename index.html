@@ -1,0 +1,452 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>موقعي للتصميم — كيبورد Gasket 3D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,700;1,700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-dark">
+
+  <!-- ==================== واجهة تسجيل الدخول ==================== -->
+  <div id="loginView">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo">م</div>
+        <span class="brand-name">موقعي <strong>للتصميم</strong></span>
+      </div>
+      <div class="topbar-actions">
+        <span class="portal-label">بوابة الدخول الآمنة</span>
+        <button class="theme-toggle js-theme-toggle" type="button" aria-label="تبديل المظهر">
+          <span class="js-theme-text">الوضع النهاري</span>
+          <span class="theme-icon js-theme-icon">??</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="hero">
+        <p class="hero-kicker">— فكرة واحدة تصنع الفرق</p>
+        <h1 class="hero-title">
+          أفكار كبيرة،<br />
+          <span>تبدأ من هنا.</span>
+        </h1>
+        <p class="hero-desc">
+          مساحة هادئة ومرتبة تجمع أدواتك ومشاريعك في مكان واحد، مصممة لتمنحك تجربة دخول مريحة وأنيقة.
+        </p>
+
+        <div class="scene-wrapper">
+          <svg class="scene" viewBox="0 0 520 270" xmlns="http://www.w3.org/2000/svg">
+            <rect class="sky" x="0" y="0" width="520" height="270" rx="28" />
+            <g class="stars">
+              <circle cx="80" cy="48" r="1.5" />
+              <circle cx="140" cy="30" r="1.2" />
+              <circle cx="210" cy="58" r="1.8" />
+              <circle cx="290" cy="36" r="1.3" />
+              <circle cx="340" cy="70" r="1.5" />
+              <circle cx="430" cy="42" r="1.7" />
+              <circle cx="465" cy="92" r="1.2" />
+              <circle cx="115" cy="96" r="1.2" />
+            </g>
+            <g class="moon">
+              <path d="M365 55 a26 26 0 1 0 28 38 a21 21 0 1 1 -28 -38 z" />
+            </g>
+            <circle class="sun" cx="378" cy="74" r="28" />
+            <g class="clouds">
+              <path d="M90 120 q15 -22 38 -12 q18 -14 38 4 q14 2 14 14 h-98 q-8 -4 8 -6 z" />
+              <path d="M320 132 q14 -16 32 -8 q14 -10 28 4 h-66 q-6 -4 6 -6 z" />
+            </g>
+            <path class="hill" d="M25 220 Q120 140 230 220 Z" />
+            <polygon class="lighthouse-beam" points="145,105 320,65 320,155" />
+            <g class="lighthouse">
+              <polygon points="122,190 132,115 152,115 162,190" fill="#e8e2d5" />
+              <polygon points="126,162 158,162 155,142 129,142" fill="#c0583c" />
+              <rect x="130" y="102" width="24" height="14" rx="2" fill="#2c3e50" />
+              <rect x="134" y="105" width="16" height="8" rx="1" fill="#f7d08a" />
+              <polygon points="127,102 142,88 157,102" fill="#c0583c" />
+            </g>
+            <path class="sea-back" d="M0 205 Q130 185 260 205 T520 205 V270 H0 Z" />
+            <path class="sea-front" d="M0 226 Q130 245 260 226 T520 226 V270 H0 Z" />
+          </svg>
+        </div>
+      </section>
+
+      <section class="card-area">
+        <div class="login-card">
+          <p class="card-kicker">أهلاً بعودتك</p>
+          <h2 class="card-title">سجّل دخولك وكمل شغلك.</h2>
+          <p class="card-subtitle">أدخل بيانات حسابك للوصول إلى لوحة التحكم الخاصة بك.</p>
+
+          <form id="loginForm" autocomplete="off">
+            <div class="field">
+              <label for="email">البريد الإلكتروني</label>
+              <div class="input-wrap">
+                <span class="input-icon">?</span>
+                <input id="email" type="email" placeholder="name@example.com" required />
+              </div>
+            </div>
+
+            <div class="field password-field">
+              <div class="label-row">
+                <label for="password">كلمة المرور</label>
+                <a href="#" class="forgot-link">نسيت كلمة المرور؟</a>
+              </div>
+
+              <div class="mascot" id="mascot" aria-hidden="true">
+                <div class="mascot-ears">
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="mascot-face">
+                  <span class="eye"></span>
+                  <span class="eye"></span>
+                  <span class="nose"></span>
+                </div>
+              </div>
+
+              <div class="input-wrap password-wrap" id="passwordWrap">
+                <div class="spotlight-beam" id="spotlightBeam"></div>
+                <span class="input-icon">??</span>
+                <input id="password" type="password" placeholder="أدخل كلمة المرور" required />
+                <button id="togglePassword" class="eye-btn" type="button" aria-label="إظهار أو إخفاء كلمة المرور">
+                  <span id="eyeText">إظهار</span>
+                  <span id="eyeIcon">??</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="options-row">
+              <label class="checkbox-label">
+                <input type="checkbox" id="rememberMe" />
+                <span>تذكرني على هذا الجهاز</span>
+              </label>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              <span>دخول إلى الحساب</span>
+              <span class="arrow">?</span>
+            </button>
+
+            <p id="statusMsg" class="status-msg"></p>
+          </form>
+
+          <div class="card-footer">
+            ما عندك حساب؟ <a href="#">أنشئ حساباً جديداً</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 موقعي للتصميم</span>
+      <span>جميع الحقوق محفوظة</span>
+    </footer>
+  </div>
+
+  <!-- ==================== الواجهة الرئيسية مع الصفحات والإطار ==================== -->
+  <div id="homeView" style="display: none; min-height: 100vh; flex-direction: column;">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo">م</div>
+        <span class="brand-name">موقعي <strong>للتصميم</strong></span>
+      </div>
+      <div class="topbar-actions">
+        <button class="theme-toggle js-theme-toggle" type="button" aria-label="تبديل المظهر">
+          <span class="js-theme-text">الوضع النهاري</span>
+          <span class="theme-icon js-theme-icon">??</span>
+        </button>
+        <button id="logoutBtn" class="theme-toggle" type="button">
+          <span>تسجيل الخروج</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="pages-container">
+      <!-- الصفحة الأولى -->
+      <section class="tab-page active" id="page-0">
+        <div class="cf-wrap">
+
+          <!-- 1. الواجهة الرئيسية (Hero) -->
+          <div class="cf-hero cf-reveal visible">
+            <div class="cf-glow-bg"></div>
+            <h1 class="cf-hero-title">
+              التدفق<br />
+              <span>الإبداعي</span>
+            </h1>
+            <p class="cf-hero-sub">
+              مساحة مرتبة تأخذ أفكارك ومشاريعك من الفكرة الأولى لحد التنفيذ الاحترافي بخطوات واضحة وسلسة.
+            </p>
+
+            <div class="cf-hero-cards">
+              <div class="cf-glass-card tilt-left">
+                <span class="cf-card-num">01</span>
+                <h3>Gasket Keyboard</h3>
+                <p>تشريح 7 طبقات 3D بألوان الموقع مع 25 خطوة</p>
+              </div>
+              <div class="cf-glass-card tilt-mid-l">
+                <span class="cf-card-num">02</span>
+                <h3>الاحتضان</h3>
+                <p>ترك الفكرة تنضج بهدوء</p>
+              </div>
+              <div class="cf-glass-card tilt-mid-r">
+                <span class="cf-card-num">03</span>
+                <h3>الإلهام</h3>
+                <p>لحظة الـ Aha! وولادة الحل</p>
+              </div>
+              <div class="cf-glass-card tilt-right">
+                <span class="cf-card-num">04</span>
+                <h3>التنفيذ</h3>
+                <p>بناء، تجربة، وإطلاق المشروع</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. قسم الموجة -->
+          <div class="cf-process cf-reveal">
+            <span class="cf-watermark">PROCESS</span>
+            <svg class="cf-wave-svg" viewBox="0 0 900 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path class="cf-wave-path" d="M 20 90 C 120 10, 220 10, 320 90 S 520 170, 620 90 S 800 10, 880 90" />
+              <circle class="cf-wave-dot" cx="120" cy="40" r="6" />
+              <circle class="cf-wave-dot" cx="320" cy="90" r="6" />
+              <circle class="cf-wave-dot" cx="520" cy="140" r="6" />
+              <circle class="cf-wave-dot" cx="720" cy="40" r="6" />
+            </svg>
+            <div class="cf-wave-labels">
+              <span>01 لوحة المفاتيح</span>
+              <span>02 الاحتضان</span>
+              <span>03 الإلهام</span>
+              <span>04 الاختيار</span>
+              <span>05 التنفيذ</span>
+            </div>
+          </div>
+
+          <!-- 3. المراحل المرقمة (01 - 05) -->
+          <div class="cf-stages">
+            <article class="cf-stage kb-card-link cf-reveal" id="openKbGuide" role="button" tabindex="0" aria-label="افتح شرح لوحة المفاتيح">
+              <div class="cf-stage-text">
+                <span class="cf-big-num">01</span>
+                <h2>تشريح الكيبورد (Gasket 3D).</h2>
+                <p>اضغط هنا للدخول إلى العرض التفاعلي 3D لمجسم Blender الحقيقي وتفصيخ الـ 7 طبقات (Keycap, Magnet Cover, Shaft, Metal Knob, Frosted Plate, PCB, ABS Chassis) مع 25 خطوة تفصيلية.</p>
+                <span class="kb-open-hint">? اضغط للدخول إلى العرض 3D</span>
+              </div>
+
+              <div class="cf-stage-visual kb-art-box">
+                <svg class="kb-art-svg" viewBox="0 0 260 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="8" y="18" width="244" height="94" rx="16" stroke="currentColor" stroke-width="3" fill="var(--card-bg)" />
+                  <rect x="22" y="34" width="18" height="16" rx="4" fill="currentColor" opacity="0.85" />
+                  <rect x="46" y="34" width="18" height="16" rx="4" fill="currentColor" opacity="0.6" />
+                  <rect x="70" y="34" width="18" height="16" rx="4" fill="currentColor" opacity="0.6" />
+                  <rect x="94" y="34" width="18" height="16" rx="4" fill="currentColor" opacity="0.6" />
+                  <rect x="118" y="34" width="18" height="16" rx="4" fill="currentColor" opacity="0.6" />
+                  <rect x="142" y="34" width="18" height="16" rx="4" fill="currentColor" opacity="0.6" />
+                  <rect x="166" y="34" width="18" height="16" rx="4" fill="currentColor" opacity="0.6" />
+                  <rect x="190" y="34" width="18" height="16" rx="4" fill="currentColor" opacity="0.6" />
+                  <circle cx="226" cy="42" r="10" fill="currentColor" opacity="0.95" />
+                  <rect x="22" y="57" width="28" height="16" rx="4" fill="currentColor" opacity="0.8" />
+                  <rect x="56" y="57" width="18" height="16" rx="4" fill="currentColor" opacity="0.6" />
+                  <rect x="80" y="57" width="18" height="16" rx="4" fill="currentColor" opacity="0.6" />
+                  <rect x="104" y="57" width="18" height="16" rx="4" fill="currentColor" opacity="0.6" />
+                  <rect x="128" y="57" width="18" height="16" rx="4" fill="currentColor" opacity="0.6" />
+                  <rect x="152" y="57" width="18" height="16" rx="4" fill="currentColor" opacity="0.6" />
+                  <rect x="176" y="57" width="18" height="16" rx="4" fill="currentColor" opacity="0.6" />
+                  <rect x="200" y="57" width="38" height="16" rx="4" fill="currentColor" opacity="0.9" />
+                  <rect x="22" y="80" width="34" height="16" rx="4" fill="currentColor" opacity="0.8" />
+                  <rect x="64" y="80" width="124" height="16" rx="4" fill="currentColor" opacity="0.95" />
+                  <rect x="196" y="80" width="42" height="16" rx="4" fill="currentColor" opacity="0.8" />
+                </svg>
+              </div>
+            </article>
+
+            <article class="cf-stage reverse cf-reveal">
+              <div class="cf-stage-text">
+                <span class="cf-big-num">02</span>
+                <h2>خذ استراحة، دع الفكرة تنضج.</h2>
+                <p>الأفكار الكبيرة تحتاج مسافة. صممنا توقيتات هادئة تمنح عقلك مساحة لربط التفاصيل تلقائياً في الخلفية.</p>
+              </div>
+              <div class="cf-stage-visual">
+                <div class="cf-timer-circle">
+                  <span>23:45</span>
+                  <small>وضع التركيز</small>
+                </div>
+              </div>
+            </article>
+
+            <article class="cf-stage cf-reveal">
+              <div class="cf-stage-text">
+                <span class="cf-big-num">03</span>
+                <h2>لحظة الإلهام (Aha).</h2>
+                <p>عندما تكون الفكرة جاهزة، نوفر لك الأدوات السريعة لالتقاطها وتوثيقها قبل أن تضيع.</p>
+              </div>
+              <div class="cf-stage-visual">
+                <div class="cf-aha-box">
+                  <span>Aha.</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="cf-stage reverse cf-reveal">
+              <div class="cf-stage-text">
+                <span class="cf-big-num">04</span>
+                <h2>تأمل واختر الأفضل.</h2>
+                <p>قارن بين الحلول والنماذج بوضوح بصري حتى تختار الفكرة الأقوى والأكثر جاهزية للتنفيذ.</p>
+              </div>
+              <div class="cf-stage-visual">
+                <div class="cf-bars">
+                  <span style="height: 45%"></span>
+                  <span style="height: 85%"></span>
+                  <span style="height: 62%"></span>
+                  <span style="height: 95%"></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="cf-stage cf-reveal">
+              <div class="cf-stage-text">
+                <span class="cf-big-num">05</span>
+                <h2>صقل ونفّذ بدقة.</h2>
+                <p>تتحول الفكرة المختارة إلى نموذج أولي متقن وجاهز للتجربة والإطلاق المباشر.</p>
+              </div>
+              <div class="cf-stage-visual">
+                <div class="cf-pulse-ring">
+                  <div class="cf-pulse-core"></div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 4. بطاقات الخدمات -->
+          <div class="cf-plans cf-reveal">
+            <div class="cf-plan-card">
+              <h3>جلسة سريعة</h3>
+              <p class="cf-plan-desc">بداية مركزة لتحديد الفكرة وجمع المراجع الأساسية.</p>
+              <ul>
+                <li>تحليل المشكلة والفكرة</li>
+                <li>بناء لوحة إلهام</li>
+                <li>خطة عمل سريعة</li>
+              </ul>
+            </div>
+
+            <div class="cf-plan-card featured">
+              <h3>سباق التصميم</h3>
+              <p class="cf-plan-desc">رحلة كاملة من الفكرة حتى النموذج التفاعلي الجاهز.</p>
+              <ul>
+                <li>مراحل التدفق الخمس كاملة</li>
+                <li>تصميم وتجربة الواجهة</li>
+                <li>تجهيز المشروع للإطلاق</li>
+              </ul>
+            </div>
+
+            <div class="cf-plan-card">
+              <h3>استوديو متكامل</h3>
+              <p class="cf-plan-desc">مرافقة مستمرة لتطوير المشاريع الكبيرة والمتقدمة.</p>
+              <ul>
+                <li>تطوير مستمر للواجهات</li>
+                <li>أنميشن وتفاعلات مخصصة</li>
+                <li>دعم وتحديثات دورية</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ==================== صفحة تشريح كيبورد Gasket (Blender 3D + 25 خطوة) ==================== -->
+      <section class="tab-page kb-anatomy-page" id="kb-guide-page">
+        <div class="anat-hud">
+          <button type="button" id="backFromKbGuide" class="anat-back-btn">? رجوع للموقع</button>
+          <div class="anat-progress-track">
+            <div class="anat-progress-fill" id="anatProgressFill"></div>
+          </div>
+          <span class="anat-step-badge" id="anatStepBadge">01 / 25</span>
+          <button type="button" id="anatSoundBtn" class="anat-sound-btn" aria-label="كتم أو تشغيل الصوت">
+            ?? الصوت: شغّال
+          </button>
+        </div>
+
+        <div class="anat-scroll-space" id="anatScrollSpace">
+          <div class="anat-sticky">
+            <div class="anat-glow"></div>
+            <div class="anat-particles" id="anatParticles"></div>
+
+            <!-- حاوية مجسم Three.js (keyboard.obj + keyboard.mtl) -->
+            <div class="kb-exploded-stage">
+              <div id="kb3dContainer"></div>
+            </div>
+
+            <!-- بطاقة الشرح السفلية للـ 25 خطوة -->
+            <div class="anat-captions">
+              <div class="anat-slide" id="anatSlide">
+                <span class="anat-kicker" id="anatKicker">01 — المقدمة</span>
+                <h2 id="anatTitle">Advanced Gasket <span>Structure.</span></h2>
+                <p id="anatDesc">اسحب للأسفل لتفصيخ الـ 7 طبقات داخل مجسم Blender 3D الحقيقي، أو حرّك الكيبورد بالماوس 360°.</p>
+              </div>
+            </div>
+
+            <div class="anat-hint">? اسحب للأسفل للانتقال بين الـ 25 خطوة • حرّك الماوس للدوران</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-page" id="page-1"><!-- الصفحة 2 --></section>
+      <section class="tab-page" id="page-2"><!-- الصفحة 3 --></section>
+      <section class="tab-page" id="page-3"><!-- الصفحة 4 --></section>
+      <section class="tab-page" id="page-4"><!-- الصفحة 5 --></section>
+    </main>
+
+    <!-- شريط التنقل الزجاجي العمودي على اليسار -->
+    <nav class="glass-dock-wrapper" aria-label="شريط الصفحات">
+      <div class="glass-dock" id="glassDock" dir="ltr">
+        <div class="dock-indicator" id="dockIndicator">
+          <div class="dock-bump"></div>
+          <div class="dock-orb"></div>
+        </div>
+
+        <button class="dock-btn active" type="button" data-index="0" aria-label="الصفحة الأولى">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 10.5L12 3l9 7.5" />
+            <path d="M5 9.5V19a1 1 0 0 0 1 1h4v-5h4v5h4a1 1 0 0 0 1-1V9.5" />
+          </svg>
+        </button>
+
+        <button class="dock-btn" type="button" data-index="1" aria-label="الصفحة الثانية">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+        </button>
+
+        <button class="dock-btn" type="button" data-index="2" aria-label="الصفحة الثالثة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9" />
+            <line x1="12" y1="8" x2="12" y2="16" />
+            <line x1="8" y1="12" x2="16" y2="12" />
+          </svg>
+        </button>
+
+        <button class="dock-btn" type="button" data-index="3" aria-label="الصفحة الرابعة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg>
+        </button>
+
+        <button class="dock-btn" type="button" data-index="4" aria-label="الصفحة الخامسة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+            <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- مكتبات Three.js لتحميل ملفات Blender (.obj / .mtl) -->
+  <script src="https://unpkg.com/three@0.128.0/build/three.min.js"></script>
+  <script src="https://unpkg.com/three@0.128.0/examples/js/loaders/MTLLoader.js"></script>
+  <script src="https://unpkg.com/three@0.128.0/examples/js/loaders/OBJLoader.js"></script>
+  <script src="https://unpkg.com/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
