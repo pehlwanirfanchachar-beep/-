@@ -162,7 +162,7 @@ body.anatomy-mode .glass-dock-wrapper,
 body.anatomy-mode #homeView > .topbar { display: none !important; }
 body.anatomy-mode .pages-container { max-width: 100%; padding: 0; margin: 0; }
 
-/* ==================== صفحة تشريح كيبورد Gasket (Blender 3D + 25 خطوة) ==================== */
+/* ==================== صفحة تشريح كيبورد Gasket 3D (25 خطوة) ==================== */
 .kb-anatomy-page {
   padding: 0;
   border: none;

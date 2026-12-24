@@ -22,7 +22,7 @@
         <span class="portal-label">بوابة الدخول الآمنة</span>
         <button class="theme-toggle js-theme-toggle" type="button" aria-label="تبديل المظهر">
           <span class="js-theme-text">الوضع النهاري</span>
-          <span class="theme-icon js-theme-icon">??</span>
+          <span class="theme-icon js-theme-icon">☀️</span>
         </button>
       </div>
     </header>
@@ -84,7 +84,7 @@
             <div class="field">
               <label for="email">البريد الإلكتروني</label>
               <div class="input-wrap">
-                <span class="input-icon">?</span>
+                <span class="input-icon">✉</span>
                 <input id="email" type="email" placeholder="name@example.com" required />
               </div>
             </div>
@@ -109,11 +109,11 @@
 
               <div class="input-wrap password-wrap" id="passwordWrap">
                 <div class="spotlight-beam" id="spotlightBeam"></div>
-                <span class="input-icon">??</span>
+                <span class="input-icon">🔒</span>
                 <input id="password" type="password" placeholder="أدخل كلمة المرور" required />
                 <button id="togglePassword" class="eye-btn" type="button" aria-label="إظهار أو إخفاء كلمة المرور">
                   <span id="eyeText">إظهار</span>
-                  <span id="eyeIcon">??</span>
+                  <span id="eyeIcon">👁</span>
                 </button>
               </div>
             </div>
@@ -125,9 +125,9 @@
               </label>
             </div>
 
-            <button type="submit" class="submit-btn">
+            <button type="button" class="submit-btn" onclick="document.getElementById('loginView').style.display='none'; document.getElementById('homeView').style.display='flex'; window.scrollTo(0,0);">
               <span>دخول إلى الحساب</span>
-              <span class="arrow">?</span>
+              <span class="arrow">←</span>
             </button>
 
             <p id="statusMsg" class="status-msg"></p>
@@ -156,7 +156,7 @@
       <div class="topbar-actions">
         <button class="theme-toggle js-theme-toggle" type="button" aria-label="تبديل المظهر">
           <span class="js-theme-text">الوضع النهاري</span>
-          <span class="theme-icon js-theme-icon">??</span>
+          <span class="theme-icon js-theme-icon">☀️</span>
         </button>
         <button id="logoutBtn" class="theme-toggle" type="button">
           <span>تسجيل الخروج</span>
@@ -229,8 +229,8 @@
               <div class="cf-stage-text">
                 <span class="cf-big-num">01</span>
                 <h2>تشريح الكيبورد (Gasket 3D).</h2>
-                <p>اضغط هنا للدخول إلى العرض التفاعلي 3D لمجسم Blender الحقيقي وتفصيخ الـ 7 طبقات (Keycap, Magnet Cover, Shaft, Metal Knob, Frosted Plate, PCB, ABS Chassis) مع 25 خطوة تفصيلية.</p>
-                <span class="kb-open-hint">? اضغط للدخول إلى العرض 3D</span>
+                <p>اضغط هنا للدخول إلى العرض التفاعلي 3D وتفصيخ الـ 7 طبقات (Keycap, Magnet Cover, Shaft, Metal Knob, Frosted Plate, PCB, ABS Chassis) مع 25 خطوة تفصيلية.</p>
+                <span class="kb-open-hint">← اضغط للدخول إلى العرض 3D</span>
               </div>
 
               <div class="cf-stage-visual kb-art-box">
@@ -353,16 +353,16 @@
         </div>
       </section>
 
-      <!-- ==================== صفحة تشريح كيبورد Gasket (Blender 3D + 25 خطوة) ==================== -->
+      <!-- ==================== صفحة تشريح كيبورد Gasket 3D (25 خطوة) ==================== -->
       <section class="tab-page kb-anatomy-page" id="kb-guide-page">
         <div class="anat-hud">
-          <button type="button" id="backFromKbGuide" class="anat-back-btn">? رجوع للموقع</button>
+          <button type="button" id="backFromKbGuide" class="anat-back-btn">→ رجوع للموقع</button>
           <div class="anat-progress-track">
             <div class="anat-progress-fill" id="anatProgressFill"></div>
           </div>
           <span class="anat-step-badge" id="anatStepBadge">01 / 25</span>
           <button type="button" id="anatSoundBtn" class="anat-sound-btn" aria-label="كتم أو تشغيل الصوت">
-            ?? الصوت: شغّال
+            🔊 الصوت: شغّال
           </button>
         </div>
 
@@ -371,7 +371,7 @@
             <div class="anat-glow"></div>
             <div class="anat-particles" id="anatParticles"></div>
 
-            <!-- حاوية مجسم Three.js (keyboard.obj + keyboard.mtl) -->
+            <!-- حاوية مجسم Three.js -->
             <div class="kb-exploded-stage">
               <div id="kb3dContainer"></div>
             </div>
@@ -381,11 +381,11 @@
               <div class="anat-slide" id="anatSlide">
                 <span class="anat-kicker" id="anatKicker">01 — المقدمة</span>
                 <h2 id="anatTitle">Advanced Gasket <span>Structure.</span></h2>
-                <p id="anatDesc">اسحب للأسفل لتفصيخ الـ 7 طبقات داخل مجسم Blender 3D الحقيقي، أو حرّك الكيبورد بالماوس 360°.</p>
+                <p id="anatDesc">اسحب للأسفل لتفصيخ الـ 7 طبقات، أو حرّك الكيبورد بالماوس/الإصبع 360°.</p>
               </div>
             </div>
 
-            <div class="anat-hint">? اسحب للأسفل للانتقال بين الـ 25 خطوة • حرّك الماوس للدوران</div>
+            <div class="anat-hint">↓ اسحب للأسفل للانتقال بين الـ 25 خطوة • حرّك الماوس للدوران</div>
           </div>
         </div>
       </section>
@@ -442,10 +442,8 @@
     </nav>
   </div>
 
-  <!-- مكتبات Three.js لتحميل ملفات Blender (.obj / .mtl) -->
+  <!-- مكتبات Three.js فقط (بدون .obj وبدون .mtl) -->
   <script src="https://unpkg.com/three@0.128.0/build/three.min.js"></script>
-  <script src="https://unpkg.com/three@0.128.0/examples/js/loaders/MTLLoader.js"></script>
-  <script src="https://unpkg.com/three@0.128.0/examples/js/loaders/OBJLoader.js"></script>
   <script src="https://unpkg.com/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
   <script src="script.js"></script>
 </body>
